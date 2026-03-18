@@ -144,7 +144,7 @@ const COLORS = ['#2563eb','#14b8a6','#f59e0b','#ef4444','#8b5cf6','#0ea5e9','#22
     window.addEventListener('load', () => initMsal());
 
     // ── Microsoft Identity / Graph API ──────────────────────────────────
-    const MSAL_CLIENT_ID = '73a4c01b-29fc-46c9-b6c8-92ddb4fe0cfe';
+    const MSAL_CLIENT_ID = '878b5152-6bab-4771-a5e0-e8ea7b74abbe';
     const MSAL_TENANT    = 'acirpriopreto.com.br';
     const SHAREPOINT_FILE_PATH = 'Processos e Inovação/Relatório Gerencial/Relatorio_dashboard_app/Base_Executiva_2026.xlsx';
     const SCOPES = ['Files.Read', 'User.Read'];
@@ -159,7 +159,7 @@ const COLORS = ['#2563eb','#14b8a6','#f59e0b','#ef4444','#8b5cf6','#0ea5e9','#22
         auth: {
           clientId: MSAL_CLIENT_ID,
           authority: `https://login.microsoftonline.com/${MSAL_TENANT}`,
-          redirectUri: window.location.href.split('?')[0]
+          redirectUri: 'https://tamyandrade.github.io/dashboard-acirp/'
         },
         cache: { cacheLocation: 'sessionStorage' }
       });
